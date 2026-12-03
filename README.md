@@ -1,24 +1,14 @@
 # Hystoff
 
-**Hystoff** — универсальный десктопный инструмент для обхода блокировок. В одном окне собраны инструменты для восстановления доступа к заблокированным сервисам: обход блокировок Discord и YouTube через Zapret, локальный прокси для Telegram и облачный VPN-туннель Cloudflare WARP.
-
-## Возможности
-
-- **Zapret** — обход блокировок Discord и YouTube без VPN (модификация DPI-пакетов).
-  - Управление профилями обхода: запуск, остановка, закрепление, скрытие незакреплённых.
-  - Проверка актуальной версии и обновление Zapret в один клик.
-  - Журнал событий рядом с профилями.
-- **Local Proxy TG** — бесплатный локальный прокси для Telegram (TgWsProxy): скачивание, установка и подключение.
-- **WARP Tunnel** — управление подключением Cloudflare WARP (WireGuard), выбор режима и диагностика.
-- **Статистика** — счётчики запусков, время работы и подключений.
+**Hystoff** — универсальный десктопный инструмент. В одном окне собраны инструменты  Zapret, локальный прокси для Telegram и Cloudflare WARP.
 
 ## Что внутри
 
 Hystoff использует открытые проекты:
 
-- [Zapret](https://github.com/Flowseal/zapret-discord-youtube) — инструмент обхода блокировок Discord и YouTube.
-- [TgWsProxy](https://github.com/Flowseal/tg-ws-proxy) — локальный прокси-сервер для Telegram.
-- Cloudflare WARP — бесплатный VPN-сервис.
+- [Zapret](https://github.com/Flowseal/zapret-discord-youtube)
+- [TgWsProxy](https://github.com/Flowseal/tg-ws-proxy)
+- Cloudflare WARP 
 
 ## Системные требования
 
